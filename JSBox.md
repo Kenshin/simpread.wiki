@@ -1,5 +1,9 @@
 ![Imgur](http://ojec5ddd5.bkt.clouddn.com/cover@jsbox.png)
 
+## 官网
+
+- <http://ksria.com/simpread>
+
 ## 简悦 iOS with JSBox 是什么
 
 简悦 iOS 版（下称 简悦 ）属于 JSBox 的脚本，所以如果想要运行，需要先 [安装 JSBox](https://itunes.apple.com/cn/app/jsbox-%E5%88%9B%E9%80%A0%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E5%85%B7/id1312014438?mt=8)，关于 JSBox 是什么，请看这几篇文章：
