@@ -4,6 +4,11 @@
 
 - <http://ksria.com/simpread>
 
+## 下载地址
+
+- **简悦** [下载地址](https://xteko.com/redir?url=http://ojec5ddd5.bkt.clouddn.com/jsbox/simpread-1.0.0.box?201805251013&name=%E7%AE%80%E6%82%A6) 
+- **简悦 · 阅读器** [下载地址](https://xteko.com/redir?url=http://ojec5ddd5.bkt.clouddn.com/jsbox/simpread-reader.box?201805251013&name=%E7%AE%80%E6%82%A6%20%C2%B7%20%E9%98%85%E8%AF%BB%E5%99%A8)
+
 ## 简悦 iOS with JSBox 是什么
 
 简悦 iOS 版（下称 简悦 ）属于 JSBox 的脚本，所以如果想要运行，需要先 [安装 JSBox](https://itunes.apple.com/cn/app/jsbox-%E5%88%9B%E9%80%A0%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E5%85%B7/id1312014438?mt=8)，关于 JSBox 是什么，请看这几篇文章：
@@ -15,11 +20,6 @@
 ## 是否收费
 
 简悦是免费产品，但需要安装 JSBox。
-
-## 下载地址
-
-- **简悦** [下载地址](https://xteko.com/redir?url=http://ojec5ddd5.bkt.clouddn.com/simpread-1.0.0.box?201805251013&name=%E7%AE%80%E6%82%A6) 
-- **简悦 · 阅读器** [下载地址](https://xteko.com/redir?url=http://ojec5ddd5.bkt.clouddn.com/simpread-reader.box?201805251013&name=%E7%AE%80%E6%82%A6%20%C2%B7%20%E9%98%85%E8%AF%BB%E5%99%A8)
 
 ## 功能介绍
 
