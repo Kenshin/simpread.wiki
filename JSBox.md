@@ -110,3 +110,10 @@
 > JSBox 带有一个叫做 **触发器脚本** 的功能，简单的说就是当通过 点击 ![Imgur](https://i.imgur.com/yeskA2tm.jpg) 分享时自动弹出菜单，具体的设置如下：
 
 ![Imgur](https://i.imgur.com/37vkidgh.png)
+
+## 一些对比图
+知乎的前后对比  
+![Imgur](https://i.imgur.com/xvBuenKm.jpg) ![Imgur](https://i.imgur.com/bxLL8eJm.jpg)
+
+代码段的前后对比（与 Safari 阅读模式的对比）  
+![Imgur](https://i.imgur.com/4mYO0shm.png) ![Imgur](https://i.imgur.com/rWK2ejVm.png) 
