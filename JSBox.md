@@ -2,7 +2,7 @@
 
 ## 官网
 
-- <http://ksria.com/simpread>
+- <http://ksria.com/simpread/#jsbox>
 
 ## 下载地址
 
