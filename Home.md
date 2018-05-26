@@ -45,6 +45,15 @@
 - [站点适配源](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%80%82%E9%85%8D%E6%BA%90)
 - [站点适配列表](https://github.com/Kenshin/simpread/wiki/%E9%80%82%E9%85%8D%E7%AB%99%E7%82%B9%E5%88%97%E8%A1%A8)
 
+联络方式
+---
+
+- [邮件](kenshin@ksria.com)
+
+- [Telegram](https://t.me/simpread)
+- [微博](http://weibo.com/23784148)
+- 提交问题到 [Github](https://github.com/Kenshin/simpread/issues/new)
+- 提交问题到 [Webstore](https://chrome.google.com/webstore/detail/simpread-reader-view/ijllcpnolfcooahcekpamkbidhejabll/support)
 ***
 
 简悦的开发故事
@@ -58,13 +67,3 @@
 - [简悦 1.0.4，可支持任意页面生成阅读模式](https://sspai.com/post/41454)
 
 - [简悦 1.1.0， 离它的小目标只差一步了，如果简悦帮助过你，现在你也可以帮助更多的人了](http://kenshin.wang/blog/#/posts/8)
-
-联络方式
----
-
-- [邮件](kenshin@ksria.com)
-
-- [Telegram](https://t.me/simpread)
-- [微博](http://weibo.com/23784148)
-- 提交问题到 [Github](https://github.com/Kenshin/simpread/issues/new)
-- 提交问题到 [Webstore](https://chrome.google.com/webstore/detail/simpread-reader-view/ijllcpnolfcooahcekpamkbidhejabll/support)
