@@ -67,3 +67,7 @@
 - [简悦 1.0.4，可支持任意页面生成阅读模式](https://sspai.com/post/41454)
 
 - [简悦 1.1.0， 离它的小目标只差一步了，如果简悦帮助过你，现在你也可以帮助更多的人了](http://kenshin.wang/blog/#/posts/8)
+
+- [各位久等了，Firefox 与 UserScript（轻阅版）已叒叕加入简悦豪华套餐](http://kenshin.wang/blog/#/posts/10)
+
+- [借助 JSBox 简悦终于来到了 iOS！](http://kenshin.wang/blog/#/posts/11)
