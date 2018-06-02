@@ -4,11 +4,11 @@
 简悦的各种平台（Platform）
 ---
 
-- [Chrome  · Firefox  → 全功能版](https://github.com/Kenshin/simpread)
+- [Chrome  · Firefox  → 全功能版](http://ksria.com/simpread/#downloads)
 
-- [Apple Safari  · Microsoft Edge  →  UserScript 轻阅版](https://github.com/Kenshin/simpread-little)
+- [Apple Safari  · Microsoft Edge  →  UserScript 轻阅版](http://ksria.com/simpread/#lite)
 
-- [iPhone   ·  iPad → iOS 版](https://github.com/Kenshin/simpread-jsbox)
+- [iPhone   ·  iPad → iOS 版](http://ksria.com/simpread/#jsbox)
 
 文档中心
 ---
