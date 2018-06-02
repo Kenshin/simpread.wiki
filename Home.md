@@ -8,7 +8,7 @@
 
 - [Apple Safari  · Microsoft Edge  →  UserScript 轻阅版](http://ksria.com/simpread/#lite)
 
-- [iPhone   ·  iPad → iOS 版](http://ksria.com/simpread/#jsbox)
+- [iPhone   ·  iPad → JSBox 版](http://ksria.com/simpread/#jsbox)
 
 文档中心
 ---
