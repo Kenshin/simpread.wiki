@@ -2,7 +2,8 @@
 ---
 - [离线安装](https://github.com/Kenshin/simpread/wiki/faq#离线安装)
 - [白名单](https://github.com/Kenshin/simpread/wiki/faq#白名单)
-- [黑名单（排除列表）](https://github.com/Kenshin/simpread/wiki/faq#排除列表)
+- [排除列表](https://github.com/Kenshin/simpread/wiki/faq#排除列表)
+- [黑名单](https://github.com/Kenshin/simpread/wiki/faq#黑名单)
 - [快捷键](https://github.com/Kenshin/simpread/wiki/faq#快捷键)
 
 - [阅读模式无法正常](https://github.com/Kenshin/simpread/wiki/faq#%E6%9F%90%E4%BA%9B%E7%AB%99%E7%82%B9%E5%B7%B2%E7%BB%8F%E9%80%82%E9%85%8D%E4%BA%86%E9%98%85%E8%AF%BB%E6%A8%A1%E5%BC%8F%E4%BD%86%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E6%98%BE%E7%A4%BA%E7%9A%84%E9%97%AE%E9%A2%98)
@@ -59,6 +60,12 @@
 - 支持 [minimatch](https://github.com/isaacs/minimatch) 方案的 URL，如：`http://*.cnbeta.com/articles/*/*.htm`
 - 支持 [站点编辑器 的 name](https://github.com/Kenshin/simpread/wiki/站点编辑器#对应字段)，如：  
 ![Imgur](http://i.imgur.com/IFc5kAEl.png) 
+
+黑名单
+---
+> 有别于排除列表，加入到黑名单中的网页将不会载入简悦的代码，而前者仅仅是无法自动进入阅读模式；
+
+黑名单仅支持 URL 与 hostname，如：http://ksria.com/simpread/ 或者 ksria.com 或者 xxx.ksria.com
 
 快捷键
 ---
