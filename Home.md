@@ -24,8 +24,11 @@
 
 - [阅读模式](https://github.com/Kenshin/simpread/wiki/阅读模式/)
 
-阅读模式种类
+阅读模式类型
 ---
+
+> 以下这些阅读模式的形态，均为简悦独有的方式
+
 - [论坛类页面及分页](https://github.com/Kenshin/simpread/wiki/%E8%AE%BA%E5%9D%9B%E7%B1%BB%E9%A1%B5%E9%9D%A2%E5%8F%8A%E5%88%86%E9%A1%B5)
 
 - [主动适配阅读模式](https://github.com/Kenshin/simpread/wiki/%E4%B8%BB%E5%8A%A8%E9%80%82%E9%85%8D%E9%98%85%E8%AF%BB%E6%A8%A1%E5%BC%8F)
@@ -35,7 +38,7 @@
 - [临时阅读模式](https://github.com/Kenshin/simpread/wiki/临时阅读模式)
 - [TXT 阅读器](https://github.com/Kenshin/simpread/wiki/TXT-%E9%98%85%E8%AF%BB%E5%99%A8)
 
-辅助功能
+进阶功能
 ---
 - [快捷键](https://github.com/Kenshin/simpread/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE)
 
@@ -44,7 +47,7 @@
    - [发送到 Kindle](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
    - [发送到 Epub](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
 
-进阶功能
+适配站点
 ---
 - [站点编辑器](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E7%BC%96%E8%BE%91%E5%99%A8)
 
