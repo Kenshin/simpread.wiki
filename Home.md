@@ -30,6 +30,8 @@
 
 - [主动适配阅读模式](https://github.com/Kenshin/simpread/wiki/%E4%B8%BB%E5%8A%A8%E9%80%82%E9%85%8D%E9%98%85%E8%AF%BB%E6%A8%A1%E5%BC%8F)
 
+- [智能匹配模式](https://github.com/Kenshin/simpread/wiki/%E6%99%BA%E8%83%BD%E9%80%82%E9%85%8D%E6%A8%A1%E5%BC%8F)
+
 - [临时阅读模式](https://github.com/Kenshin/simpread/wiki/临时阅读模式)
 - [TXT 阅读器](https://github.com/Kenshin/simpread/wiki/TXT-%E9%98%85%E8%AF%BB%E5%99%A8)
 
