@@ -60,6 +60,8 @@
 - [站点适配源](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%80%82%E9%85%8D%E6%BA%90)
 - [站点适配列表](https://github.com/Kenshin/simpread/wiki/%E9%80%82%E9%85%8D%E7%AB%99%E7%82%B9%E5%88%97%E8%A1%A8)
 
+- [站点集市](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%9B%86%E5%B8%82) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
+
 联络方式
 ---
 
