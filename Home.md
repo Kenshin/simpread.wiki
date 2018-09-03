@@ -50,9 +50,9 @@
    - [发送到 Kindle](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
    - [发送到 Epub](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
 
-- [插件系统](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F)
+- [插件系统](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
 
-- [待决站点](https://github.com/Kenshin/simpread/wiki/%E5%BE%85%E5%86%B3%E7%AB%99%E7%82%B9)
+- [待决站点](https://github.com/Kenshin/simpread/wiki/%E5%BE%85%E5%86%B3%E7%AB%99%E7%82%B9) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
 
 高级功能
 ---
