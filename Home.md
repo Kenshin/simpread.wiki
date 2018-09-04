@@ -10,6 +10,10 @@
 
 - [iPhone   ·  iPad → JSBox 版](http://ksria.com/simpread/#jsbox)
 
+***
+**为了更好的阅读文档，请先安装 [Github Wiki](https://simpread.ksria.cn/sites/details/BwMjbvozQH) 适配站点。**
+***
+
 文档中心
 ---
 
