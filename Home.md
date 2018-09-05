@@ -55,6 +55,7 @@
 
 - [发送到生产力工具（授权服务）](https://github.com/Kenshin/simpread/wiki/%E6%8E%88%E6%9D%83%E6%9C%8D%E5%8A%A1)
    - [导出到 Kindle](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
+   - [常见问题](授权服务-FAQ)
 
 - [插件系统](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
    - [插件编写](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%BC%96%E5%86%99)
