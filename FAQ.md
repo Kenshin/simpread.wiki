@@ -43,7 +43,7 @@
 添加规则：
 - 支持 URL 如： http://www.jianshu.com/p/2917e4e0169d
 - 支持 [minimatch](https://github.com/isaacs/minimatch) 方案的 URL，如：`http://*.cnbeta.com/articles/*/*.htm`
-- 支持 [站点编辑器 的 name](https://github.com/Kenshin/simpread/wiki/站点编辑器#对应字段)，如：  
+- 支持 [站点编辑器 的 name](站点编辑器#对应字段)，如：  
 
 ![Imgur](https://i.imgur.com/DgQYFsn.png)
 
@@ -58,7 +58,7 @@
 添加规则：
 - 支持 URL 如： http://www.jianshu.com/p/2917e4e0169d
 - 支持 [minimatch](https://github.com/isaacs/minimatch) 方案的 URL，如：`http://*.cnbeta.com/articles/*/*.htm`
-- 支持 [站点编辑器 的 name](https://github.com/Kenshin/simpread/wiki/站点编辑器#对应字段)，如：  
+- 支持 [站点编辑器 的 name](站点编辑器#对应字段)，如：  
 ![Imgur](http://i.imgur.com/IFc5kAEl.png) 
 
 黑名单
@@ -69,12 +69,12 @@
 
 快捷键
 ---
-关于 快捷键支持 的FAQ，请 [访问这里](https://github.com/Kenshin/simpread/wiki/快捷键)
+关于 快捷键支持 的FAQ，请 [访问这里](快捷键)
 
 某些站点已经适配了阅读模式，但无法正常显示的问题
 ---
 
-[站点编辑器](https://github.com/Kenshin/simpread/wiki/站点编辑器) 使用了 URL 适配规则，加入相同规则的 URL 对应页面的结构如果不相同，如：  
+[站点编辑器](站点编辑器) 使用了 URL 适配规则，加入相同规则的 URL 对应页面的结构如果不相同，如：  
 
 > http://www.jianshu.com/p/2917e4e0169d  
 > http://www.jianshu.com/p/2917e4e0169de
@@ -82,7 +82,7 @@
 就会出现如下界面：  
 ![Imgur](http://i.imgur.com/jckXO4yl.png)
 
-目前这种情况的解决办法是将此 URL 加入到 [排除列表](https://github.com/Kenshin/simpread/wiki/入门指南（-操作指引-）#排除列表) 或者 [报告给我](https://github.com/Kenshin/simpread/issues/new)。
+目前这种情况的解决办法是将此 URL 加入到 [排除列表](入门指南（-操作指引-）#排除列表) 或者 [报告给我](https://github.com/Kenshin/simpread/issues/new)。
 
 阅读模式/快捷键的冲突
 ---
@@ -95,21 +95,21 @@
 
 测试版通道
 ---
-测试版下载说明，请移步 [这里](https://github.com/Kenshin/simpread/wiki/%E6%B5%8B%E8%AF%95%E7%89%88)
+测试版下载说明，请移步 [这里](%E6%B5%8B%E8%AF%95%E7%89%88)
 
 自定义样式
 ---
-关于 自定义样式 的FAQ，请 [访问这里](https://github.com/Kenshin/simpread/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A0%B7%E5%BC%8F)
+关于 自定义样式 的FAQ，请 [访问这里](%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A0%B7%E5%BC%8F)
 
 授权服务
 ---
-关于 授权服务 的FAQ，请 [访问这里](https://github.com/Kenshin/simpread/wiki/%E6%8E%88%E6%9D%83%E6%9C%8D%E5%8A%A1)
+关于 授权服务 的FAQ，请 [访问这里](%E6%8E%88%E6%9D%83%E6%9C%8D%E5%8A%A1)
 
 发送到 Kindle
 ---
-关于 发送到 Kindle 的FAQ，请 [访问这里](https://github.com/Kenshin/simpread/wiki/%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
+关于 发送到 Kindle 的FAQ，请 [访问这里](%E5%8F%91%E9%80%81%E5%88%B0-Kindle)
 
 无法删除当前站点
 ---
-通过 `站点编辑器` 只能删除自行添加的站点（即：本地适配站点），`官方源与第三方源` 的站点都无法删除。详细请看 [站点适配源](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%80%82%E9%85%8D%E6%BA%90)  
-如果需要删除 `官方源与第三方源` 请使用 [站点管理器](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E7%AE%A1%E7%90%86%E5%99%A8)
+通过 `站点编辑器` 只能删除自行添加的站点（即：本地适配站点），`官方源与第三方源` 的站点都无法删除。详细请看 [站点适配源](%E7%AB%99%E7%82%B9%E9%80%82%E9%85%8D%E6%BA%90)  
+如果需要删除 `官方源与第三方源` 请使用 [站点管理器](%E7%AB%99%E7%82%B9%E7%AE%A1%E7%90%86%E5%99%A8)
