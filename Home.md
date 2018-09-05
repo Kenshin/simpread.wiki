@@ -59,8 +59,6 @@
 - [插件系统](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
    - [插件编写](https://github.com/Kenshin/simpread/wiki/%E6%8F%92%E4%BB%B6%E7%BC%96%E5%86%99)
 
-- [待决站点](https://github.com/Kenshin/simpread/wiki/%E5%BE%85%E5%86%B3%E7%AB%99%E7%82%B9) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
-
 - [账户系统](https://github.com/Kenshin/simpread/wiki/%E8%B4%A6%E6%88%B7%E7%B3%BB%E7%BB%9F) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
 
 高级功能
@@ -73,6 +71,8 @@
 - [站点适配源](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%80%82%E9%85%8D%E6%BA%90)
 
 - [站点集市（站点适配列表）](https://github.com/Kenshin/simpread/wiki/%E7%AB%99%E7%82%B9%E9%9B%86%E5%B8%82) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
+
+- [待决站点](https://github.com/Kenshin/simpread/wiki/%E5%BE%85%E5%86%B3%E7%AB%99%E7%82%B9) ![new.png](https://i.loli.net/2018/09/03/5b8caea95e852.png) 
 
 联络方式
 ---
