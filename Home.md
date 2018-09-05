@@ -45,8 +45,7 @@
 进阶功能
 ---
 - [快捷键](https://github.com/Kenshin/simpread/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE)
-
-- [浮动控制面板（FAP）与浮动控制栏（FAB）](https://github.com/Kenshin/simpread/wiki/%E6%B5%AE%E5%8A%A8%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%EF%BC%88FAP%EF%BC%89%E4%B8%8E%E6%B5%AE%E5%8A%A8%E6%8E%A7%E5%88%B6%E6%A0%8F%EF%BC%88FAB%EF%BC%89)
+- [浮动动作面板](https://github.com/Kenshin/simpread/wiki/%E6%B5%AE%E5%8A%A8%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF%EF%BC%88FAP%EF%BC%89%E4%B8%8E%E6%B5%AE%E5%8A%A8%E6%8E%A7%E5%88%B6%E6%A0%8F%EF%BC%88FAB%EF%BC%89)
 - [自定义样式](https://github.com/Kenshin/simpread/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A0%B7%E5%BC%8F)
 - [临时页面](临时页面)
 - [导出到本地](https://github.com/Kenshin/simpread/wiki/%E4%BF%9D%E5%AD%98%E5%88%B0%E6%9C%AC%E5%9C%B0)
