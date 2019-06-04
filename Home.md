@@ -1,5 +1,12 @@
 简悦 SimpRead - 帮助中心
 =======
+
+### 注意：此文档已停止更新，新的文章地址在 http://ksria.com/simpread/docs/#/
+
+
+***
+
+
 **为了更好的阅读文档，请先安装 [Github Wiki](https://simpread.ksria.cn/sites/details/BwMjbvozQH) 适配站点。**
 
 ***
